@@ -1,0 +1,28 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Signed out: AI-generated models, images, and RSG tokens are unavailable until sign-in. FocusRing is a declared Lens Studio torus primitive, not a generated mesh or image.",
+    "No ui, icon, sfx, or music assets. The brief forbids text, numbers, task names, extra panels, voice, and a second gesture, and it specifies one simple ring and one simple material. Pulse, cyan fill, and white flash are states of that material. Music is omitted because this is an effect/utility timer, not a game-like or ambient score."
+  ],
+  "retries": 0,
+  "tier": "effect/utility",
+  "theme": {
+    "style": "simple, clean, untextured",
+    "palette": "pale white, soft cyan, brief white",
+    "mood": "calm, quiet, minimal"
+  },
+  "assets": [
+    {
+      "type": "primitive",
+      "name": "FocusRing",
+      "primitive": "torus",
+      "description": "A thin open circular ring seen straight on, hollow through the middle, narrow rounded band, outer span much wider than the band, smooth untextured surface, pale and simple.",
+      "animate": "no",
+      "rest": "wall_mounted",
+      "target_size_cm": [12, 12, 1],
+      "material": "one simple unlit material; faint pale outline, soft cyan fill, white flash"
+    }
+  ]
+}

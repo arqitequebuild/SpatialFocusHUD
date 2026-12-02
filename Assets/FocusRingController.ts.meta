@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/e6744e9f-0df2-4d79-b2d2-8521fb617b4c>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 624805cf-3127-41db-be1f-db03d7abc8bd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 624805cf-3127-41db-be1f-db03d7abc8bd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> ae1d1a7a-ec7a-4963-8289-99a1b3bcbb13
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/ae1d1a7a-ec7a-4963-8289-99a1b3bcbb13>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: dd8656c5-b4a9-41fe-be5e-b44055409332
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    colliderHalfSize: false
+    debugCollider: false
+    ringMesh: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - ringMesh: !<reference.RenderMeshVisual> 00000000-0000-0000-0000-000000000000
+      colliderHalfSize: !<float> 6.000000
+      debugCollider: false
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.RenderMeshVisual ringMesh
+    - // @input float colliderHalfSize = 6
+    - // @input bool debugCollider
